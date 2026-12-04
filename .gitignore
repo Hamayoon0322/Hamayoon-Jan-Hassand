@@ -57,6 +57,7 @@ htmlcov/
 **/dist/
 **/coverage/
 **/*.tsbuildinfo
+/frontend/AGENTS.md
 **/playwright-report/
 **/test-results/
 .playwright-cli/
