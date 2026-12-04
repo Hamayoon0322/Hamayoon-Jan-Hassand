@@ -1,0 +1,155 @@
+/* DIGITAL SIGNATURE — provisional token layer v0.1
+   Exploration baseline only. Replace after creative direction approval.
+   Components should reference semantic variables, not hard-code these values.
+*/
+:root {
+  color-scheme: light;
+
+  /* Color roles — temporary neutral study */
+  --color-canvas: #f4f2ed;
+  --color-canvas-raised: #ece9e2;
+  --color-surface: #fbfaf7;
+  --color-surface-inverse: #202322;
+  --color-text-primary: #202322;
+  --color-text-secondary: #535854;
+  --color-text-muted: #747a75;
+  --color-accent: #536c70;
+  --color-accent-hover: #3f575b;
+  --color-accent-active: #34494c;
+  --color-border: #d4d2cb;
+  --color-border-strong: #a8aaa4;
+  --color-focus: #375b80;
+  --color-success: #3e6a51;
+  --color-warning: #8b6126;
+  --color-error: #9c4340;
+  --color-disabled: #9b9d98;
+  --color-selection: #dce4dd;
+
+  /* Type roles — family choices remain provisional */
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-heading: Arial, Helvetica, sans-serif;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-mono: "Courier New", monospace;
+  --type-display: clamp(3rem, 9vw, 8rem);
+  --type-h1: clamp(2.5rem, 6.5vw, 6rem);
+  --type-h2: clamp(2rem, 4vw, 3.75rem);
+  --type-h3: clamp(1.35rem, 2.4vw, 2rem);
+  --type-body-large: 1.25rem;
+  --type-body: 1rem;
+  --type-small: 0.875rem;
+  --type-eyebrow: 0.6875rem;
+  --leading-body: 1.6;
+  --leading-heading: 1.05;
+  --tracking-display: -0.055em;
+  --tracking-eyebrow: 0.12em;
+
+  /* Layout */
+  --container-content: 84rem;
+  --container-reading: 43rem;
+  --container-wide: 100rem;
+  --grid-columns-desktop: 12;
+  --grid-columns-tablet: 8;
+  --grid-columns-mobile: 4;
+  --grid-gap: clamp(1rem, 2vw, 2rem);
+  --gutter-desktop: clamp(2rem, 5vw, 6rem);
+  --gutter-tablet: clamp(1.5rem, 4vw, 3rem);
+  --gutter-mobile: 1.25rem;
+  --section-space-desktop: clamp(6rem, 12vw, 12rem);
+  --section-space-tablet: clamp(4rem, 9vw, 7rem);
+  --section-space-mobile: clamp(3.5rem, 13vw, 5.5rem);
+
+  /* Spacing scale */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Shape and effects */
+  --radius-none: 0;
+  --radius-small: 0.125rem;
+  --radius-control: 0.25rem;
+  --radius-card: 0.375rem;
+  --radius-pill: 999px;
+  --border-thin: 1px;
+  --border-thick: 2px;
+  --shadow-none: none;
+  --shadow-soft: 0 8px 28px rgba(25, 30, 28, 0.08);
+  --opacity-disabled: 0.48;
+  --opacity-subtle: 0.72;
+  --opacity-overlay: 0.68;
+
+  /* Layering */
+  --z-base: 0;
+  --z-raised: 10;
+  --z-sticky: 30;
+  --z-overlay: 60;
+  --z-toast: 80;
+
+  /* Motion — tokens describe possibilities, not mandatory animations */
+  --duration-fast: 140ms;
+  --duration-standard: 220ms;
+  --duration-emphasis: 420ms;
+  --duration-reveal: 620ms;
+  --ease-standard: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-exit: cubic-bezier(0.7, 0, 0.84, 0);
+}
+
+/* Optional semantic dark-theme mapping; not a commitment to ship a theme. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-canvas: #171918;
+  --color-canvas-raised: #222624;
+  --color-surface: #1d201f;
+  --color-surface-inverse: #f1efe9;
+  --color-text-primary: #f1efe9;
+  --color-text-secondary: #c0c4be;
+  --color-text-muted: #a0a69f;
+  --color-accent: #a5c2bd;
+  --color-accent-hover: #bfd5d1;
+  --color-accent-active: #d4e2df;
+  --color-border: #393e3b;
+  --color-border-strong: #646b66;
+  --color-focus: #a4c9f0;
+  --color-success: #94c6a1;
+  --color-warning: #e1bd79;
+  --color-error: #e99b96;
+  --color-disabled: #858b85;
+  --color-selection: #39453f;
+  --shadow-soft: 0 10px 32px rgba(0, 0, 0, 0.22);
+}
+
+/* Desktop >= 1024px; tablet 768–1023px; mobile < 768px.
+   Keep the exact breakpoints adjustable with the approved design system. */
+@media (max-width: 63.999rem) {
+  :root {
+    --gutter-desktop: var(--gutter-tablet);
+    --section-space-desktop: var(--section-space-tablet);
+  }
+}
+@media (max-width: 47.999rem) {
+  :root {
+    --gutter-desktop: var(--gutter-mobile);
+    --section-space-desktop: var(--section-space-mobile);
+    --grid-gap: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 1ms;
+    --duration-standard: 1ms;
+    --duration-emphasis: 1ms;
+    --duration-reveal: 1ms;
+  }
+}

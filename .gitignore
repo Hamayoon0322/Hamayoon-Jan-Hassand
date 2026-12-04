@@ -1,0 +1,84 @@
+# Local environment files; keep safe templates only
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Machine-specific credential stores and private key material
+**/.envrc
+**/.netrc
+**/.pypirc
+**/.npmrc
+**/.ssh/
+**/.aws/
+**/credentials.json
+**/*credentials*.json
+**/secrets.json
+**/secrets.*
+!**/secrets.example.json
+**/*service-account*.json
+**/id_rsa
+**/id_ed25519
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Python environments, bytecode, test and analysis output
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+*.py[cod]
+.coverage
+.coverage.*
+htmlcov/
+
+# Local databases, backups and data dumps; never publish local records
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.dump
+*.backup
+*.bak
+*.sql
+*.sql.gz
+
+# Node dependencies, caches and generated output
+**/node_modules/
+**/.next/
+**/.turbo/
+**/.output/
+**/out/
+**/dist/
+**/coverage/
+**/*.tsbuildinfo
+**/playwright-report/
+**/test-results/
+.playwright-cli/
+npm-debug.log*
+yarn-debug.log*
+
+# Django collected static files and user-uploaded media
+**/staticfiles/
+**/media/
+
+# Local QA copies, generated evidence, and externally sourced inspiration captures
+/frontend/qa-*-isolated/
+/qa-evidence/
+**/reference-captures/
+*.log
+
+# Internal phase/approval reports are not part of the source-code publication set
+/PHASE_*.md
+/PROJECT_COMPLETE_ARCHITECTURE_AND_CODEBASE_ANALYSIS.md
+/DIGITAL_SIGNATURE_Content_Approval_Sheet.md
+/frontend/PHASE05_IMPLEMENTATION.md
+
+# OS/editor debris
+**/.DS_Store
+**/Thumbs.db

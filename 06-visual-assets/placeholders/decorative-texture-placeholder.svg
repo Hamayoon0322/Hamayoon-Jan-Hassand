@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+<title id="title">TEXTURE PLACEHOLDER placeholder</title><desc id="desc">No texture selected. This is a labeled frame, not a photograph or project screenshot.</desc>
+<rect width="900" height="600" fill="#f4f2ed"/><path d="M0 120H900M0 240H900M0 360H900M0 480H900M180 0V600M360 0V600M540 0V600M720 0V600" stroke="#d4d2cb" stroke-width="1" opacity=".55"/>
+<rect x="18" y="18" width="864" height="564" fill="none" stroke="#536c70" stroke-width="2" stroke-dasharray="9 9"/>
+<text x="50%" y="48%" text-anchor="middle" fill="#202322" font-family="Arial,Helvetica,sans-serif" font-size="27" letter-spacing="4">TEXTURE PLACEHOLDER</text>
+<text x="50%" y="56%" text-anchor="middle" fill="#535854" font-family="Courier New,monospace" font-size="13">No texture selected</text>
+<text x="28" y="570" fill="#747a75" font-family="Courier New,monospace" font-size="10">PLACEHOLDER / NOT FOR PUBLICATION</text>
+</svg>

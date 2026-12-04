@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="title desc">
+<title id="title">PERSONAL PORTRAIT placeholder</title><desc id="desc">Replace with an approved authentic portrait. This is a labeled frame, not a photograph or project screenshot.</desc>
+<rect width="600" height="760" fill="#f4f2ed"/><path d="M0 152H600M0 304H600M0 456H600M0 608H600M120 0V760M240 0V760M360 0V760M480 0V760" stroke="#d4d2cb" stroke-width="1" opacity=".55"/>
+<rect x="18" y="18" width="564" height="724" fill="none" stroke="#536c70" stroke-width="2" stroke-dasharray="9 9"/>
+<text x="50%" y="48%" text-anchor="middle" fill="#202322" font-family="Arial,Helvetica,sans-serif" font-size="27" letter-spacing="4">PERSONAL PORTRAIT</text>
+<text x="50%" y="56%" text-anchor="middle" fill="#535854" font-family="Courier New,monospace" font-size="13">Replace with an approved authentic portrait</text>
+<text x="28" y="730" fill="#747a75" font-family="Courier New,monospace" font-size="10">PLACEHOLDER / NOT FOR PUBLICATION</text>
+</svg>

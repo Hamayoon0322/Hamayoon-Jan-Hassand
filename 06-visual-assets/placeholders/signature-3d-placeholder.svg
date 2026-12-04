@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+<title id="title">SIGNATURE 3D VISUAL placeholder</title><desc id="desc">Reserved for original artwork; static fallback. This is a labeled frame, not a photograph or project screenshot.</desc>
+<rect width="1000" height="800" fill="#f4f2ed"/><path d="M0 160H1000M0 320H1000M0 480H1000M0 640H1000M200 0V800M400 0V800M600 0V800M800 0V800" stroke="#d4d2cb" stroke-width="1" opacity=".55"/>
+<rect x="18" y="18" width="964" height="764" fill="none" stroke="#536c70" stroke-width="2" stroke-dasharray="9 9"/>
+<text x="50%" y="48%" text-anchor="middle" fill="#202322" font-family="Arial,Helvetica,sans-serif" font-size="36" letter-spacing="4">SIGNATURE 3D VISUAL</text>
+<text x="50%" y="56%" text-anchor="middle" fill="#535854" font-family="Courier New,monospace" font-size="17">Reserved for original artwork; static fallback</text>
+<text x="28" y="770" fill="#747a75" font-family="Courier New,monospace" font-size="14">PLACEHOLDER / NOT FOR PUBLICATION</text>
+</svg>

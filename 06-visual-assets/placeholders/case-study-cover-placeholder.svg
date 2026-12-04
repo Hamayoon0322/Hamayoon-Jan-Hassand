@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">CASE STUDY COVER placeholder</title><desc id="desc">Use an approved image or original diagram. This is a labeled frame, not a photograph or project screenshot.</desc>
+<rect width="1440" height="900" fill="#f4f2ed"/><path d="M0 180H1440M0 360H1440M0 540H1440M0 720H1440M288 0V900M576 0V900M864 0V900M1152 0V900" stroke="#d4d2cb" stroke-width="1" opacity=".55"/>
+<rect x="18" y="18" width="1404" height="864" fill="none" stroke="#536c70" stroke-width="2" stroke-dasharray="9 9"/>
+<text x="50%" y="48%" text-anchor="middle" fill="#202322" font-family="Arial,Helvetica,sans-serif" font-size="40" letter-spacing="4">CASE STUDY COVER</text>
+<text x="50%" y="56%" text-anchor="middle" fill="#535854" font-family="Courier New,monospace" font-size="19">Use an approved image or original diagram</text>
+<text x="28" y="870" fill="#747a75" font-family="Courier New,monospace" font-size="16">PLACEHOLDER / NOT FOR PUBLICATION</text>
+</svg>

@@ -1,0 +1,313 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "name": "DIGITAL SIGNATURE — Phase 02 visual-system draft (Phase 03 foundation selected)",
+  "version": "0.2.0",
+  "status": "Phase 02 token proposal. Owner selected the Direction D foundation for Phase 03 on 1 December 2026; component details and production validation remain open.",
+  "source": {
+    "direction": "D — Hybrid Digital Signature (owner-selected foundation for Phase 03)",
+    "structure": "Swiss Editorial Futurism",
+    "palette": "D — Mineral Signature",
+    "typography": "System B — Instrument Serif / Manrope / IBM Plex Mono",
+    "signatureVisual": "Signature Lattice, SVG-first with optional future WebGL enhancement",
+    "approvalScope": "Direction D, Palette D, Typography B, full-name primary wordmark, HJH secondary monogram, light reading theme, and SVG-first Signature Lattice. See ../../03-website-ui-ux-design/approval-record.md."
+  },
+  "color": {
+    "primitive": {
+      "paper": {
+        "value": "#E9E6DE"
+      },
+      "paper-alt": {
+        "value": "#E3E0D6"
+      },
+      "ivory": {
+        "value": "#F4F1E8"
+      },
+      "stone": {
+        "value": "#DCDAD1"
+      },
+      "ink": {
+        "value": "#1D2420"
+      },
+      "forest": {
+        "value": "#415F52"
+      },
+      "forest-hover": {
+        "value": "#334B40"
+      },
+      "forest-pressed": {
+        "value": "#263B31"
+      },
+      "moss": {
+        "value": "#667E63"
+      },
+      "lime": {
+        "value": "#CDE96D"
+      },
+      "text-secondary": {
+        "value": "#46514B"
+      },
+      "text-muted": {
+        "value": "#5D665F"
+      },
+      "line": {
+        "value": "#C1C0B8"
+      },
+      "divider": {
+        "value": "#D2D0C7"
+      },
+      "white": {
+        "value": "#FFFFFF"
+      },
+      "black-stage": {
+        "value": "#1D2420"
+      },
+      "stage-raised": {
+        "value": "#27312B"
+      },
+      "stage-ink": {
+        "value": "#F4F1E8"
+      },
+      "success-ink": {
+        "value": "#24543A"
+      },
+      "success-surface": {
+        "value": "#E6F1E8"
+      },
+      "warning-ink": {
+        "value": "#775000"
+      },
+      "warning-surface": {
+        "value": "#FFF2D1"
+      },
+      "error-ink": {
+        "value": "#9E3029"
+      },
+      "error-surface": {
+        "value": "#FCE9E7"
+      },
+      "info-ink": {
+        "value": "#315B60"
+      },
+      "info-surface": {
+        "value": "#E8F1EF"
+      }
+    },
+    "semantic": {
+      "canvas": {
+        "value": "{color.primitive.paper.value}"
+      },
+      "canvas-subtle": {
+        "value": "{color.primitive.paper-alt.value}"
+      },
+      "surface": {
+        "value": "{color.primitive.ivory.value}"
+      },
+      "surface-raised": {
+        "value": "{color.primitive.stone.value}"
+      },
+      "text-primary": {
+        "value": "{color.primitive.ink.value}"
+      },
+      "text-secondary": {
+        "value": "{color.primitive.text-secondary.value}"
+      },
+      "text-muted": {
+        "value": "{color.primitive.text-muted.value}"
+      },
+      "accent-primary": {
+        "value": "{color.primitive.forest.value}"
+      },
+      "accent-hover": {
+        "value": "{color.primitive.forest-hover.value}"
+      },
+      "accent-active": {
+        "value": "{color.primitive.forest-pressed.value}"
+      },
+      "accent-secondary": {
+        "value": "{color.primitive.lime.value}"
+      },
+      "border": {
+        "value": "{color.primitive.line.value}"
+      },
+      "border-control": {
+        "value": "#757D76"
+      },
+      "divider": {
+        "value": "{color.primitive.divider.value}"
+      },
+      "focus": {
+        "value": "{color.primitive.ink.value}"
+      },
+      "selection-surface": {
+        "value": "#E1E8E0"
+      },
+      "selection-ink": {
+        "value": "#294A38"
+      },
+      "disabled-ink": {
+        "value": "#5D665F"
+      },
+      "disabled-surface": {
+        "value": "#DCDAD1"
+      },
+      "stage-canvas": {
+        "value": "{color.primitive.black-stage.value}"
+      },
+      "stage-surface": {
+        "value": "{color.primitive.stage-raised.value}"
+      },
+      "stage-text": {
+        "value": "{color.primitive.stage-ink.value}"
+      },
+      "success-ink": {
+        "value": "{color.primitive.success-ink.value}"
+      },
+      "success-surface": {
+        "value": "{color.primitive.success-surface.value}"
+      },
+      "warning-ink": {
+        "value": "{color.primitive.warning-ink.value}"
+      },
+      "warning-surface": {
+        "value": "{color.primitive.warning-surface.value}"
+      },
+      "error-ink": {
+        "value": "{color.primitive.error-ink.value}"
+      },
+      "error-surface": {
+        "value": "{color.primitive.error-surface.value}"
+      },
+      "info-ink": {
+        "value": "{color.primitive.info-ink.value}"
+      },
+      "info-surface": {
+        "value": "{color.primitive.info-surface.value}"
+      }
+    },
+    "gradients": {
+      "signature": {
+        "value": "linear-gradient(135deg, #415F52 0%, #667E63 52%, #CDE96D 100%)",
+        "usage": "Small original artwork only; not text-bearing UI."
+      },
+      "forest-to-stone": {
+        "value": "linear-gradient(120deg, #415F52 0%, #DCDAD1 100%)",
+        "usage": "Optional diagram/cover accent, never behind body copy without contrast check."
+      },
+      "stage-atmosphere": {
+        "value": "radial-gradient(ellipse at 62% 38%, rgba(102,126,99,.34) 0%, rgba(29,36,32,0) 66%)",
+        "usage": "Contained dark signature-art stage only."
+      },
+      "highlight": {
+        "value": "linear-gradient(90deg, #CDE96D 0%, #CDE96D 100%)",
+        "usage": "Short mark/highlight paired with dark ink; not a focus indicator."
+      },
+      "image-overlay": {
+        "value": "linear-gradient(180deg, rgba(29,36,32,0) 38%, rgba(29,36,32,.78) 100%)",
+        "usage": "Caption overlay on verified images only; test each crop and retain a solid-color caption fallback."
+      }
+    },
+    "themeStrategy": "One primary light reading theme. The dark near-forest region is a contained signature-art surface, not a promised site-wide dark theme or theme switch. Revisit if the owner requests a second theme."
+  },
+  "typography": {
+    "families": {
+      "display": {
+        "value": "Instrument Serif",
+        "fallback": "Georgia, 'Times New Roman', serif",
+        "weight": "400",
+        "role": "Hero/display and occasional editorial emphasis"
+      },
+      "sans": {
+        "value": "Manrope",
+        "fallback": "'Arial', sans-serif",
+        "weight": "400 800",
+        "role": "Headings, body, navigation, controls"
+      },
+      "mono": {
+        "value": "IBM Plex Mono",
+        "fallback": "'Courier New', monospace",
+        "weight": "400 500",
+        "role": "Technical metadata and short indices"
+      }
+    },
+    "fontAssets": "Research WOFF2 samples and OFL texts are in ../01-creative-direction/fonts/. Latin subsets only; production font coverage/license verification remains required."
+  },
+  "spacing": {
+    "0": "0px",
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "20px",
+    "6": "24px",
+    "8": "32px",
+    "10": "40px",
+    "12": "48px",
+    "16": "64px",
+    "20": "80px",
+    "24": "96px",
+    "32": "128px"
+  },
+  "layout": {
+    "maxContent": "1440px",
+    "readingMeasure": "68ch",
+    "wideMeasure": "88ch",
+    "gridColumns": {
+      "mobile": 4,
+      "tablet": 8,
+      "desktop": 12
+    },
+    "breakpoints": {
+      "mobile": "0–479px",
+      "largeMobile": "480–767px",
+      "tablet": "768–1023px",
+      "laptop": "1024–1279px",
+      "desktop": "1280–1599px",
+      "wide": "1600px+"
+    },
+    "gutters": {
+      "mobile": "16px",
+      "largeMobile": "20px",
+      "tablet": "24px",
+      "laptop": "28px",
+      "desktop": "32px",
+      "wide": "40px"
+    },
+    "outerMargins": {
+      "mobile": "16px",
+      "largeMobile": "20px",
+      "tablet": "28px",
+      "laptop": "36px",
+      "desktop": "48px",
+      "wide": "max(48px, calc((100vw - 1440px)/2))"
+    }
+  },
+  "shape": {
+    "radius-none": "0px",
+    "radius-xs": "2px",
+    "radius-sm": "4px",
+    "radius-md": "8px",
+    "radius-pill": "999px",
+    "border-thin": "1px",
+    "border-strong": "2px",
+    "shadow-editorial": "0 10px 28px rgba(29,36,32,.08)",
+    "shadow-overlay": "0 24px 64px rgba(29,36,32,.18)"
+  },
+  "motion": {
+    "instant": "0ms",
+    "fast": "120ms",
+    "standard": "200ms",
+    "emphasized": "320ms",
+    "spatial": "520ms",
+    "ease-standard": "cubic-bezier(.2,.7,.2,1)",
+    "ease-enter": "cubic-bezier(.16,1,.3,1)",
+    "ease-exit": "cubic-bezier(.4,0,1,1)",
+    "reducedMotion": "Nonessential movement and spatial transforms are removed; use immediate state change or opacity-only feedback."
+  },
+  "decisionsPendingOwnerApproval": [
+    "Final wordmark and monogram vector construction, spacing, and small-size rendering",
+    "Contextual component states and complete contrast/focus validation",
+    "Font glyph coverage for required scripts and production font verification",
+    "Final image/content choices and page-level owner approval",
+    "Production implementation and device/accessibility validation"
+  ]
+}

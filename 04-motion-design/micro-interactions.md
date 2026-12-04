@@ -1,0 +1,34 @@
+# Micro-Interaction Library
+
+Use the named duration/easing tokens in [motion-system.md](motion-system.md). Every state must remain understandable without movement. Rows marked “conditional” are future patterns only; do not add them to Phase 03 pages unless product content requires them.
+
+| Interaction | Trigger → visual response / state | Duration + easing | Keyboard behavior | Touch behavior | Reduced motion |
+|---|---|---|---|---|---|
+| **Primary button** | Hover: darken fill. Press: translateY 1 px, then return. Disabled/loading state changes label and semantics; don't imply success early. | Hover 160 ms; press 100 ms; interface easing. | Native button/link activation; visible focus outline immediate. Space/Enter as native. | 44 px minimum target; pressed color, no hover-only state. | Instant color/state; remove press movement. |
+| **Secondary button** | Hover: subtle paper surface; border remains. Press: 1 px maximum, no scale. | 160/100 ms; interface. | Same as primary. | Same as primary. | Immediate fill/border state. |
+| **Text link underline** | Hover/focus draws underline left-to-right; visited link semantics remain browser-native. | 160 ms; interface. | Focus outline remains visible; underline persists during focus. | No reveal needed; underlined/clickable appearance stays. | Underline appears immediately. |
+| **Icon button** | Hover/press changes surface/ink and may move icon ≤1 px; label/tooltip supplies purpose. | 100–160 ms; interface. | Accessible name; native button; focus outline. | ≥44×44 CSS px; no directional hover behavior. | Immediate state change. |
+| **Magnetic button** | **Not recommended for this brand.** No cursor attraction, no layout displacement; use regular button feedback. | None. | No special behavior. | No effect. | No effect. |
+| **Project card** | Hover/focus changes border and underline; optional image opacity only. Link destination remains stable. | 160–220 ms; interface. | One clear link, no nested interactive elements; outline equals hover emphasis. | Visible tap feedback; card does not depend on hover. | No movement; border/text state remains. |
+| **Image hover** | Only on actual, non-essential images: slight contrast/opacity reveal or caption. No zoom/crop shift. | ≤220 ms; interface. | Same treatment on keyboard focus if image is linked. | No hover; caption and details visible by default. | Static image. |
+| **Navigation active state** | Current page underline/weight is persistent; route change may crossfade underline. | 160 ms; interface. | `aria-current="page"`; focus remains distinct. | Same persistent state. | Immediate underline. |
+| **Input focus** | Border changes to focus color and a 3 px external outline appears; label stays fixed. | Outline immediate; color ≤100 ms. | Native tab order; focus never jumps. | 48 px input height; label and helper remain visible. | Immediate; no pulse/glow. |
+| **Validation** | Error text/icon appears next to field; border and message update together. No shake. Clear error when valid according to actual rules. | ≤160 ms; interface. | On submit, announce summary and focus first invalid field; associate message with control. | Same feedback; input text preserved. | Immediate state and text. |
+| **Dropdown/select** | Native open/selected state; avoid custom animated list unless needed. | Native/instant; optional menu fade 100 ms. | Native select behavior; arrows/Enter/Escape as platform supports. | Native picker on mobile. | Immediate. |
+| **Accordion/disclosure** | Native `<details>` open/close; content expands in flow, no clipping. If animated, 160 ms opacity only, no forced max-height. | 160 ms; enter/exit easing. | Summary toggles with Enter/Space; Escape behavior documented if custom. | Same native affordance and large summary hit area. | Opens/closes immediately. |
+| **Tabs** | Conditional: use only for true mutually-exclusive panels. Underline/fill moves or changes; panel content updates without animated horizontal slide. | 160 ms; interface. | Roving tab index; arrows move; Home/End optional per pattern; `aria-selected`. | Swipe not required; visible tab controls. | Instant panel swap. |
+| **Search** | Text changes query; results update after a sensible debounce if implemented; announce result count, preserve cursor/focus. No per-keystroke card animation. | State immediate; optional result opacity 160 ms. | Labeled input, clear button accessible, Escape may clear only if documented. | Full-width field, native keyboard, no hover affordance. | Immediate result update. |
+| **Filter chip** | Click selects/deselects and updates result set; selected fill/border plus text or icon. Empty state appears when relevant. | 100 ms chip; ≤220 ms results. | Real button with `aria-pressed`; Tab/Space/Enter work; result count announced. | ≥44 px minimum height; wrapped chips have 8–12 px token gap. | Immediate state; no list movement animation. |
+| **Tooltip** | Conditional, only for supplementary info; show on hover/focus after 300 ms, dismiss on Escape/blur. Never contains essential controls. | 160 ms opacity; 300 ms delay. | Focusable trigger and accessible relationship; Escape closes. | Tap toggles and dismisses on outside/second tap; no hover assumption. | Immediate show/hide; persistent text available if needed. |
+| **Copy to clipboard** | User activates Copy; on confirmed success change label to “Copied”; failure says “Could not copy”. Never claim success before promise resolves. | Press 100 ms; confirmation fade 160 ms; interface. | Button has stable name; live status announced; focus stays on button. | Same; target ≥44 px. | Text state changes immediately. |
+| **Theme switch** | Not in current system. Do not add unless owner selects a second theme. | — | — | — | Approved light reading theme remains. |
+| **Back to top** | Conditional on long pages: simple in-flow footer link or unobtrusive button; no floating motion. | Native anchor; optional 160 ms opacity. | Link targets `#top`; focus destination only if user intent requires it. | Same target and no hover dependence. | Native instant jump. |
+| **Mobile menu** | Native disclosure opens/closes; list fades/raises 4 px only when allowed. | 160 ms; interface. | Summary toggles; Escape closes; focus returns to summary. | Tap summary; menu width fits viewport; no swipe-only close. | Immediate open/close. |
+
+## State integrity rules
+
+- Do not animate a disabled control into an enabled appearance before it is actually enabled.
+- Do not use color, movement or icon alone for selected, success, warning, error or loading states; preserve text/status semantics.
+- Do not use a spinner without a label or timeout strategy.
+- Do not trap pointer/touch on decorative elements; no magnetic interaction, cursor replacement or hover-only content.
+- In reduced motion, remove movement but keep focus, pressed, selected, validation and success/error changes.
